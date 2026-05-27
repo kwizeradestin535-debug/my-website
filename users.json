@@ -1,0 +1,32 @@
+[
+  {
+    "username": "User",
+    "password": "123",
+    "role": "citizen"
+  },
+  {
+    "username": "Destin",
+    "password": "123",
+    "role": "citizen"
+  },
+  {
+    "username": "DESTIN",
+    "password": "Destin535@",
+    "role": "leader"
+  },
+  {
+    "username": "Kwizera",
+    "password": "123@",
+    "role": "citizen"
+  },
+  {
+    "username": "Rushema",
+    "password": "123",
+    "role": "citizen"
+  },
+  {
+    "username": "Etienne",
+    "password": "123",
+    "role": "citizen"
+  }
+]
